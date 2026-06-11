@@ -14,9 +14,9 @@ import org.springframework.web.bind.annotation.RequestParam;
 public class TeluskoController2 
 {
 	@GetMapping("/info")
-	public String displayMessage(@RequestParam("name")String name,Model model) {
-		System.out.println(name+ "is in Controller");
-		String response="Hello! "+name+ "Welcome to myy cheese balls";
+	public String displayMessage(@RequestParam("nam") String name,Model model) {
+		System.out.println(name+ " is in Controller");
+		String response="Hello! "+name+ " Welcome to myy cheese balls";
 		model.addAttribute("info",response);
 		return "index";
 		
